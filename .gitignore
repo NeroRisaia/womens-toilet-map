@@ -1,0 +1,3 @@
+data/raw/tiles/
+data/raw/osm_toilets_*.json
+__pycache__/

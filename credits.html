@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7a1f5c">
+  <title>出典 - 女性トイレマップ（非公式）</title>
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <h1>出典・データについて</h1>
+    <div class="toolbar"><a class="ext" href="./">地図へ戻る</a></div>
+  </header>
+  <main class="credits">
+    <section id="list">
+      <h2>表示しているトイレ</h2>
+      <ul class="plain">
+        <li>OpenStreetMap で <code>amenity=toilets</code> のうち、<code>female=yes</code>（女性用あり）または <code>unisex=yes</code>（男女共用）のもの … 赤紫のピン</li>
+        <li>OpenStreetMap で男女のタグが無いもの … 灰色のピン（「男女の別は未確認」と表示。女性が使えるかは現地で確認してください）</li>
+        <li>表示しないもの: 男性専用（<code>female=no</code> で <code>unisex=yes</code> でないもの、または <code>male=only</code>）、一般の人が使えないもの（<code>access=private</code> / <code>access=no</code>）</li>
+        <li><code>female=only</code>・<code>unisex=female</code> も「女性用あり」として表示します。</li>
+        <li>綺麗さ・新しさでの絞り込みはしていません。</li>
+      </ul>
+      <h2>出典</h2>
+      <ul class="plain">
+        <li>地図・トイレの位置: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>。データは <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">Open Database License（ODbL）1.0</a> で提供されています。Overpass API で取得（2026年12月3日時点）。<br>
+          このアプリが同梱するトイレのデータ（data/toilets-jp.json）は OpenStreetMap のデータから作った派生データベースのため、ODbL 1.0 で提供します（世田谷区の部分は下記の CC BY 4.0 の表示に従います）。</li>
+        <li>世田谷区の補完: このアプリは以下の著作物を改変して利用しています。<br>
+          バリアフリートイレ一覧（公共施設・駅舎等）（令和7年4月時点）、世田谷区、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="noopener">クリエイティブ・コモンズ・ライセンス 表示 4.0国際</a>（https://creativecommons.org/licenses/by/4.0/deed.ja）<br>
+          入手元: 世田谷区「<a href="https://www.city.setagaya.lg.jp/02092/4424.html" target="_blank" rel="noopener">バリアフリートイレ・ベンチ情報</a>」（テキスト版 トイレ2025 の公衆便所・公共施設）。利用条件: <a href="https://www.city.setagaya.lg.jp/01000/5451.html" target="_blank" rel="noopener">世田谷区オープンデータ利用規約</a>。<br>
+          改変の内容: 「車椅子対応あり」のトイレの抽出、住所からの座標付け、表示用の項目への変換。この地図は世田谷区が作成したものではありません。<br>
+          区の資料で「車椅子対応あり」と書かれたトイレだけを、男女共用の個室として載せています（区の資料に「男女共用」の記載そのものはありません。車椅子対応トイレは性別を問わず使える個室として扱う、当アプリ作成者の判断です）。駅舎の分は駅構内のため載せていません。位置は所在地の住所を国土地理院の住所検索で座標にしたもので、建物の入口とずれることがあります。データの加工（抽出・座標付け）は当アプリ作成者が行いました。</li>
+        <li>位置の算出: 出典 国土地理院（住所検索）。</li>
+        <li>地図ライブラリ: <a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a> 1.9.4（BSD 2-Clause License、&copy; 2010-2023 Volodymyr Agafonkin、&copy; 2010-2011 CloudMade）。ライセンス全文は <a href="./vendor/leaflet/LICENSE.txt">こちら</a>。</li>
+        <li>アプリのアイコン・ピンの絵: 当アプリ作成者の自作です。「Googleマップ」は Google LLC の商標です。</li>
+      </ul>
+      <h2>ご注意</h2>
+      <p>個人が作成した非公式の地図です。OpenStreetMap 財団・世田谷区・Google とは関係ありません。情報が古い・誤っている場合があります。営業時間や利用可否は現地の表示に従ってください。</p>
+    </section>
+  </main>
+</body>
+</html>

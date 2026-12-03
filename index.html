@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: https://tile.openstreetmap.org; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#7a1f5c">
+  <title>女性トイレマップ（非公式）</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./vendor/leaflet/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header>
+    <h1>女性トイレマップ（非公式）</h1>
+    <div class="toolbar">
+      <button id="locate" type="button">現在地</button>
+      <button id="nearest" type="button">最寄り</button>
+      <a class="ext" href="./credits.html">出典</a>
+    </div>
+    <p id="status" role="status">データを読み込んでいます…</p>
+    <p id="geoStatus" role="status" hidden></p>
+  </header>
+
+  <main>
+    <ul class="legend" aria-label="ピンの色">
+      <li><span class="dot g-ok"></span>女性用あり・男女共用</li>
+      <li><span class="dot g-unknown"></span>男女の別は未確認（地図データに記載なし）</li>
+    </ul>
+    <div id="follow" role="status"></div>
+    <div id="mapWrap">
+      <div id="map"></div>
+      <div id="empty" hidden>この付近に登録されたトイレがありません（データが少ない地域です）</div>
+    </div>
+    <section id="list">
+      <h2 id="listTitle">近くのトイレ</h2>
+      <ul id="items"></ul>
+    </section>
+    <p class="foot">個人が作成した非公式の地図です。情報が古い・誤っている場合があります。現地の表示に従ってください。</p>
+  </main>
+
+  <script src="./vendor/leaflet/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
